@@ -1,0 +1,2 @@
+Jag började med att fundera på vad jag skulle börja med, jag bestämde mig för att införskaffa en svart bakgrund via grafik, efter lite strul så fick jag till det. Sen fortsatte jag med att försöka få in en boll i grafiken också som skulle åka åt sidorna. Men när jag satte in bollen i grafiken så visade sig bara bollen och inte den svarta bakgrunden så det slutade med att jag bytte färgen på grafiken, använde denna kod  g.setColor(new Color(0x000000)); sedan använde jag         g.fillRect(0,0,800,600); vilket gjorde så att jag bytte height och width. 
+ 
