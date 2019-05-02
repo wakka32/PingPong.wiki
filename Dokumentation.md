@@ -1,0 +1,7 @@
+Det som gick bra med denna uppgift var att jag hade en bra och inte allt för svår idé, detta gjorde så jag kunde börja programmera snabbare så jag sparade tid, alltså jag hade en bra planering innan jag började med uppgiften. Det som gick mindre bra var att få in en bild i grafiken, det blev mycket strul men efter ett tag så fick jag det att fungera. 
+
+
+Jag har lärt mig mycket saker medans jag gjorde denna uppgift, som tex hur jag lägger in en bild i grafiken, jag vet även nu hur man byter bakgrunden på grafik, jag lärde mig mer om vad grafik är och hur koden ser ut. Jag blev även bättre på att planera en uppgift och lägga upp arbetet i små delar, tex jag började med att fixa en bakgrund, senare försökte jag få till en boll, efter jag hade gjort bollen så började jag fixa så att den kunde röra sig. När bollen kunde röra sig åt en sida så började jag fixa så att den kunde studsa på kanterna. Sedan slutade jag med att göra en liten rektangel som bollen ska studsa på, och som sista grej fixade jag så jag kan styra den rektangeln med musen. Så det jag har lärt mig är mycket mer tekniker hur jag ska lösa problem och tex hur man gör en boll/en liten plattform i grafiken.
+
+
+ Det jag skulle göra som skillnad är att få till bilden lite snabbare i grafiken, tex det tog väldigt lång tid och mycket strul innan bilden blev som den skulle bli i. Det var även väldigt rörigt med hur jag skulle dela upp dokumenten med mina olika grafiker. 
